@@ -1,7 +1,31 @@
 {
   "colorPalette": "electric-blue",
   "glassSurfaces": false,
+  "glassmorphic": false,
   "entries": [
+    {
+      "id": "20260704-013100-a81c",
+      "title": "Vikidin",
+      "commanders": [
+        "Vikidin"
+      ],
+      "dateStart": "2026-07-04T05:31:00.000Z",
+      "dateEnd": "2026-07-04T06:15:40.000Z",
+      "dateLabel": "7/4/2026, 1:31:00 AM - 7/4/2026, 2:15:40 AM",
+      "url": "https://kudzooks.github.io/YaK-WvW-5-2-26/?report=20260704-013100-a81c",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 41,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20260503-020208-rc39",
       "title": "Vikidin",
